@@ -9,6 +9,8 @@ A crowd-sourced list of phishing training simulators and their signatures.
 | Proofpoint Wombat | `X-ThreatSim-ID`, `X-ThreatSim-Header` |
 | Cofense           | `X-PhishMe`         |
 | PhishMe           | `X-PhishMeTracking` |
+| Bullphish         | `X-Mailer: Bullphish`, `x-graphus-bullphish`,|
+| Huntress          | `X-PHISHTEST-Curricula` |
 
 ## How To Contribute
 
